@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 1000" preserveAspectRatio="xMidYMid slice">
+  <defs>
+    <radialGradient id="g6" cx="52%" cy="34%" r="78%">
+      <stop offset="0%" stop-color="#16B894" stop-opacity="0.30"/>
+      <stop offset="42%" stop-color="#16302C" stop-opacity="0.95"/>
+      <stop offset="100%" stop-color="#07100F"/>
+    </radialGradient>
+    <linearGradient id="v6" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="55%" stop-color="#07100F" stop-opacity="0"/>
+      <stop offset="100%" stop-color="#07100F" stop-opacity="0.85"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="1000" fill="#0A1514"/>
+  <rect width="800" height="1000" fill="url(#g6)"/>
+  <ellipse cx="410" cy="330" rx="250" ry="300" fill="#16B894" opacity="0.06"/>
+  <path d="M250 610 Q400 730 550 610" fill="none" stroke="#EAF3F1" stroke-opacity="0.35" stroke-width="6" stroke-linecap="round"/>
+  <path d="M285 612 Q400 700 515 612" fill="none" stroke="#16B894" stroke-opacity="0.55" stroke-width="3" stroke-linecap="round"/>
+  <circle cx="618" cy="250" r="4" fill="#EAF3F1" opacity="0.7"/>
+  <circle cx="648" cy="286" r="2.5" fill="#EAF3F1" opacity="0.5"/>
+  <rect width="800" height="1000" fill="url(#v6)"/>
+  <text x="60" y="150" font-family="Georgia,serif" font-size="150" fill="#EAF3F1" opacity="0.06" font-weight="700">06</text>
+</svg>
