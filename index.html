@@ -1,0 +1,198 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Lumen Dental Studio — Calm, design-led dentistry in Chicago's West Loop</title>
+  <meta name="description" content="Lumen Dental Studio is a calm, design-led dental practice in Chicago's West Loop: gentle exams, whitening, clear aligners and veneers — with honest plans and anxiety-free care. Book a visit.">
+  <meta property="og:title" content="Lumen Dental Studio — Calm, design-led dentistry">
+  <meta property="og:description" content="Modern dental care, honest plans, and a team that's genuinely gentle with nervous patients.">
+  <meta name="theme-color" content="#07100F">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%2307100F'/%3E%3Cpath d='M16 7C11 7 8.5 9 8.5 13.5C8.5 18 10.5 21.5 12.2 25.5C12.9 27 14 23.5 16 23.5C18 23.5 19.1 27 19.8 25.5C21.5 21.5 23.5 18 23.5 13.5C23.5 9 21 7 16 7Z' fill='%234FE3C1'/%3E%3C/svg%3E">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,500;0,9..144,600;0,9..144,700;1,9..144,500;1,9..144,600&family=Manrope:wght@400;500;600;700&family=Space+Mono:wght@400;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/css/styles.css">
+</head>
+<body class="no-js">
+  <!-- LOADER (branded intro) -->
+  <div class="loader" id="loader">
+    <div class="loader__inner">
+      <div class="loader__mark">Lumen Dental</div>
+      <div class="loader__bar"><i></i></div>
+      <div class="loader__pct">0%</div>
+    </div>
+    <div class="loader__curtain"></div>
+  </div>
+
+  <div class="grain" aria-hidden="true"></div>
+  <div class="glow" style="width:560px;height:560px;background:rgba(79,227,193,.12);top:-140px;right:-80px"></div>
+  <div class="glow" style="width:460px;height:460px;background:rgba(106,184,255,.08);bottom:6%;left:-160px"></div>
+
+  <div id="site-header"></div>
+  <div id="mobile-menu"></div>
+
+  <main>
+    <!-- ============ HERO ============ -->
+    <section class="hero" data-spotlight>
+      <div class="spotlight" aria-hidden="true"></div>
+      <div class="hero__canvas">
+        <canvas id="tooth-canvas"></canvas>
+        <!-- Mobile/low-power fallback: animated CSS enamel form (no WebGL payload) -->
+        <div class="hero__fallback" id="tooth-fallback" aria-hidden="true">
+          <div class="css-tooth"><span class="css-tooth__body"></span><span class="css-tooth__ring"></span><span class="css-tooth__spark"></span></div>
+        </div>
+      </div>
+      <div class="hero__grad" aria-hidden="true"></div>
+      <div class="container hero__content">
+        <p class="hallmark hero__eyebrow" data-reveal>· West Loop, Chicago · Calm since 2014</p>
+        <!-- EDIT: hero headline -->
+        <h1 class="display h-hero hero__title" data-split data-split-load>Dentistry,<br>without the <em>dread</em>.</h1>
+        <div class="hero__row">
+          <div class="hero__cta-row" data-reveal>
+            <a class="btn btn__gold" data-magnetic data-nav href="contact.html"><span>Book a visit</span><svg class="arrow" width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.4"><path d="M3 8h9M8 4l4 4-4 4"/></svg></a>
+            <a class="btn btn__ghost" data-magnetic data-nav href="portfolio.html"><span>See our smiles</span></a>
+          </div>
+          <!-- EDIT: hero supporting line -->
+          <p class="hero__aside" data-reveal>Calm, design-led dental care in Chicago’s West Loop — modern treatments, honest plans, and a team that’s genuinely gentle with nervous patients.</p>
+        </div>
+      </div>
+      <div class="scroll-cue" aria-hidden="true"><span>Scroll</span><i></i></div>
+    </section>
+
+    <!-- ============ MARQUEE ============ -->
+    <div class="marquee" data-marquee aria-hidden="true"></div>
+
+    <!-- ============ MANIFESTO ============ -->
+    <section class="section" id="intro">
+      <div class="container split">
+        <div>
+          <p class="hallmark" data-reveal>· The studio ·</p>
+          <!-- EDIT: manifesto headline -->
+          <h2 class="display h-1" data-split style="margin:22px 0 26px">Care that<br>feels <em>designed</em>.</h2>
+          <p class="lede" data-reveal>No rushed chairs, no judgement, no surprise invoices. Every visit starts with listening and a plan you actually understand — then unhurried, precise work you can see the reasoning behind.</p>
+          <div style="margin-top:34px" data-reveal>
+            <a class="link-underline accent" data-nav href="about.html">Meet the studio&nbsp;→</a>
+          </div>
+        </div>
+        <div class="grid" style="gap:16px" data-parallax="0.08">
+          <div class="card" data-tilt style="aspect-ratio:5/4;overflow:hidden">
+            <div class="card__glow"></div>
+            <div class="work__ph" style="position:absolute;inset:0">LM</div>
+          </div>
+          <div class="grid two-col" style="gap:16px">
+            <div class="card" data-tilt style="aspect-ratio:1;overflow:hidden"><div class="card__glow"></div><div class="work__ph" style="position:absolute;inset:0">·</div></div>
+            <div class="card" data-tilt style="aspect-ratio:1;overflow:hidden"><div class="card__glow"></div><div class="work__ph" style="position:absolute;inset:0">·</div></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ SERVICES ============ -->
+    <section class="section section--tight" id="capabilities">
+      <div class="container">
+        <div class="section__head">
+          <div class="eyebrow-row"><p class="hallmark" data-reveal>· What we do ·</p><p class="muted" data-reveal>Six chairs, one standard</p></div>
+          <h2 class="display h-1" data-split>From a gentle clean<br>to a whole new <em>smile</em>.</h2>
+        </div>
+        <div class="grid two-col" id="services-list"></div>
+      </div>
+    </section>
+
+    <!-- ============ FEATURED SMILES ============ -->
+    <section class="section" id="work">
+      <div class="container wide">
+        <div class="section__head">
+          <div class="eyebrow-row"><p class="hallmark" data-reveal>· Recent smiles ·</p>
+            <a class="link-underline muted" data-nav href="portfolio.html" data-reveal>All smiles&nbsp;→</a></div>
+          <h2 class="display h-1" data-split>Small changes,<br>big difference.</h2>
+        </div>
+        <div class="work-grid" id="work-grid" data-limit="5"></div>
+      </div>
+    </section>
+
+    <!-- ============ STATS ============ -->
+    <section class="section--tight">
+      <div class="container">
+        <div class="stats" id="stats"></div>
+      </div>
+    </section>
+
+    <!-- ============ TESTIMONIALS ============ -->
+    <section class="section" id="voices">
+      <div class="container wide">
+        <div class="section__head">
+          <div class="eyebrow-row">
+            <p class="hallmark" data-reveal>· What patients say ·</p>
+            <p class="accent" data-reveal style="font-family:var(--font-mono);font-size:.85rem;letter-spacing:.06em">★ 4.9 / 5 · 300+ Google reviews</p>
+          </div>
+          <h2 class="display h-1" data-split style="margin-top:6px">Even the nervous<br>ones come back.</h2>
+        </div>
+        <div class="tstm">
+          <div class="tstm__track" id="tstm-track"></div>
+          <div class="tstm__controls">
+            <button data-tstm-prev aria-label="Previous testimonial"><svg width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.4"><path d="M10 3L5 8l5 5"/></svg></button>
+            <button data-tstm-next aria-label="Next testimonial"><svg width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.4"><path d="M6 3l5 5-5 5"/></svg></button>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <div id="site-footer"></div>
+
+  <!-- fallback CSS enamel form (kept inline; only used on touch/low-power) -->
+  <style>
+    .css-tooth{position:relative;width:min(46vw,300px);aspect-ratio:1;animation:toothfloat 6s ease-in-out infinite}
+    .css-tooth__body{position:absolute;inset:12%;
+      border-radius:52% 52% 48% 48%/58% 58% 42% 42%;
+      background:radial-gradient(circle at 38% 30%,#ffffff,#dfeee9 46%,#b9d2cb 80%);
+      box-shadow:0 24px 70px rgba(79,227,193,.26),inset -12px -16px 34px rgba(22,48,44,.45),inset 12px 14px 30px rgba(255,255,255,.65)}
+    .css-tooth__ring{position:absolute;inset:3%;border-radius:50%;border:1px solid rgba(79,227,193,.4);
+      box-shadow:0 0 46px rgba(106,184,255,.22)}
+    .css-tooth__spark{position:absolute;top:18%;right:20%;width:34px;height:34px;
+      background:radial-gradient(closest-side,rgba(234,250,245,.9),transparent);animation:twinkle 2.6s ease-in-out infinite}
+    .css-tooth__spark::before,.css-tooth__spark::after{content:"";position:absolute;left:50%;top:50%;background:#eafaf5;border-radius:2px}
+    .css-tooth__spark::before{width:2px;height:100%;transform:translate(-50%,-50%)}
+    .css-tooth__spark::after{width:100%;height:2px;transform:translate(-50%,-50%)}
+    @keyframes toothfloat{0%,100%{transform:translateY(0) rotate(-4deg)}50%{transform:translateY(-14px) rotate(4deg)}}
+    @keyframes twinkle{0%,100%{opacity:.4;transform:scale(.85)}50%{opacity:1;transform:scale(1.1)}}
+    @media (prefers-reduced-motion:reduce){.css-tooth,.css-tooth__spark{animation:none}}
+  </style>
+
+  <!-- ===================== SCRIPTS ===================== -->
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/@studio-freight/lenis@1.0.42/dist/lenis.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/howler/2.2.4/howler.min.js"></script>
+
+  <script src="assets/js/config.js"></script>
+  <script src="assets/js/content.js"></script>
+  <script src="assets/js/cursor.js"></script>
+  <script src="assets/js/sound.js"></script>
+  <script src="assets/js/main.js"></script>
+
+  <!-- 3D HERO GATE: only load Three.js on capable, non-touch, wide devices -->
+  <script>
+    (function () {
+      var coarse = window.matchMedia("(pointer: coarse)").matches;
+      var small = window.innerWidth < 860;
+      var lowMem = (navigator.deviceMemory && navigator.deviceMemory <= 4);
+      var reduce = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+      var canWebGL = (function () { try { var c = document.createElement("canvas");
+        return !!(window.WebGLRenderingContext && (c.getContext("webgl") || c.getContext("experimental-webgl"))); }
+        catch (e) { return false; } })();
+      if (coarse || small || lowMem || reduce || !canWebGL) {
+        var fb = document.getElementById("tooth-fallback"); if (fb) fb.classList.add("on");
+        var cv = document.getElementById("tooth-canvas"); if (cv) cv.style.display = "none";
+        return;
+      }
+      var t = document.createElement("script");
+      t.src = "https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js";
+      t.onload = function () { var s = document.createElement("script"); s.src = "assets/js/scene3d.js"; document.body.appendChild(s); };
+      t.onerror = function () { var fb = document.getElementById("tooth-fallback"); if (fb) fb.classList.add("on"); };
+      document.body.appendChild(t);
+    })();
+  </script>
+</body>
+</html>

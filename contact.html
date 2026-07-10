@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Book a visit — Lumen Dental Studio</title>
+  <meta name="description" content="Book a visit to Lumen Dental Studio in Chicago's West Loop. Tell us what brings you in and we'll reply within one business day with a time. Mon–Fri, 8am–5pm.">
+  <meta name="theme-color" content="#07100F">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%2307100F'/%3E%3Cpath d='M16 7C11 7 8.5 9 8.5 13.5C8.5 18 10.5 21.5 12.2 25.5C12.9 27 14 23.5 16 23.5C18 23.5 19.1 27 19.8 25.5C21.5 21.5 23.5 18 23.5 13.5C23.5 9 21 7 16 7Z' fill='%234FE3C1'/%3E%3C/svg%3E">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,500;0,9..144,600;0,9..144,700;1,9..144,500;1,9..144,600&family=Manrope:wght@400;500;600;700&family=Space+Mono:wght@400;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/css/styles.css">
+</head>
+<body class="no-js">
+  <div class="loader" id="loader"><div class="loader__inner"><div class="loader__mark">Lumen Dental</div><div class="loader__bar"><i></i></div><div class="loader__pct">0%</div></div><div class="loader__curtain"></div></div>
+  <div class="grain" aria-hidden="true"></div>
+  <div class="glow" style="width:480px;height:480px;background:rgba(79,227,193,.10);bottom:-120px;right:-100px"></div>
+
+  <div id="site-header"></div>
+  <div id="mobile-menu"></div>
+
+  <main>
+    <section class="section" style="padding-top:calc(var(--header-h) + 8vw)">
+      <div class="container split" style="align-items:flex-start">
+        <!-- LEFT: intro + details -->
+        <div>
+          <p class="hallmark" data-reveal>· Book a visit ·</p>
+          <!-- EDIT: contact hero headline -->
+          <h1 class="display h-hero" data-split data-split-load style="margin:24px 0 26px">Come say<br><em>hello</em>.</h1>
+          <p class="lede" data-reveal style="margin-bottom:34px">Tell us what brings you in — a checkup, a specific worry, or just a fresh start. We’ll reply within one business day with a time that suits you. New and nervous patients especially welcome.</p>
+
+          <div class="grid" style="gap:22px;max-width:420px" data-reveal>
+            <div><p class="hallmark no-rule" style="margin-bottom:8px">Call</p><a class="link-underline" id="c-phone" href="#">—</a></div>
+            <div><p class="hallmark no-rule" style="margin-bottom:8px">Email</p><a class="link-underline" data-nav id="c-email" href="#">email</a></div>
+            <div><p class="hallmark no-rule" style="margin-bottom:8px">Studio</p><p class="muted" id="c-address">—</p></div>
+            <div><p class="hallmark no-rule" style="margin-bottom:8px">Hours</p><p class="accent" id="c-hours">—</p></div>
+          </div>
+        </div>
+
+        <!-- RIGHT: booking form -->
+        <div class="card" style="padding:clamp(26px,3vw,40px)" data-reveal>
+          <h2 class="h-3" style="margin-bottom:6px">Request an appointment</h2>
+          <p class="muted" style="margin-bottom:26px;font-size:.95rem">Takes a minute. We’ll do the rest.</p>
+          <form class="form" data-form novalidate>
+            <div class="form__row">
+              <div class="field"><label for="name">Name</label><input id="name" name="name" type="text" required autocomplete="name"><span class="field__error"></span></div>
+              <div class="field"><label for="phone">Phone</label><input id="phone" name="phone" type="tel" required autocomplete="tel"><span class="field__error"></span></div>
+            </div>
+            <div class="form__row">
+              <div class="field"><label for="email">Email</label><input id="email" name="email" type="email" required autocomplete="email"><span class="field__error"></span></div>
+              <div class="field"><label for="patient">Patient status</label>
+                <select id="patient" name="patient">
+                  <option>New patient</option>
+                  <option>Returning patient</option>
+                </select><span class="field__error"></span></div>
+            </div>
+            <div class="field"><label for="type">What brings you in?</label>
+              <select id="type" name="type">
+                <option>Checkup &amp; clean</option>
+                <option>Whitening</option>
+                <option>Clear aligners</option>
+                <option>Veneers / cosmetic</option>
+                <option>A specific problem or pain</option>
+                <option>Nervous patient — just a chat first</option>
+              </select><span class="field__error"></span></div>
+            <div class="field"><label for="message">Anything we should know?</label><textarea id="message" name="message" required placeholder="A worry, a goal, a sensitivity, the best days to reach you…"></textarea><span class="field__error"></span></div>
+            <label style="display:flex;gap:10px;align-items:center;font-size:.9rem;color:var(--text-muted);text-transform:none;letter-spacing:0;font-family:var(--font-body)">
+              <input type="checkbox" name="subscribe" value="yes" style="width:auto" checked> Send me gentle checkup reminders &amp; the occasional offer.
+            </label>
+            <button class="btn btn__gold" type="submit" style="justify-content:center"><span>Send request</span><span class="spinner"></span></button>
+            <div class="form-success" data-success><svg width="15" height="15" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M3 8.5l3.2 3.2L13 5"/></svg><span>Got it — we’ll be in touch within one business day.</span></div>
+            <p class="form-note">By sending, you agree to be contacted about your appointment. We never share your details.</p>
+          </form>
+        </div>
+      </div>
+    </section>
+
+    <div class="marquee" data-marquee aria-hidden="true"></div>
+  </main>
+
+  <div id="site-footer"></div>
+
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/@studio-freight/lenis@1.0.42/dist/lenis.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/howler/2.2.4/howler.min.js"></script>
+  <script src="assets/js/config.js"></script>
+  <script src="assets/js/content.js"></script>
+  <script src="assets/js/cursor.js"></script>
+  <script src="assets/js/sound.js"></script>
+  <script src="assets/js/main.js"></script>
+  <!-- page-specific: inject contact details from config -->
+  <script>
+    (function () {
+      var b = (window.SITE_CONFIG || {}).business || {};
+      function set(id, txt, href) { var e = document.getElementById(id); if (!e) return; if (txt != null) e.textContent = txt; if (href) e.setAttribute("href", href); }
+      set("c-email", b.email, "mailto:" + b.email);
+      set("c-phone", b.phone, "tel:" + (b.phone || "").replace(/[^\d+]/g, ""));
+      set("c-address", (b.address || []).join(", "));
+      set("c-hours", b.hours);
+    })();
+  </script>
+</body>
+</html>
